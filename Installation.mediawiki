@@ -1,5 +1,3 @@
-#summary Installation manual
-
 = Requirements =
 
 Before you can use the AminoEPGGrabber, you will need to have a few things installed on your machine.
